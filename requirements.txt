@@ -1,0 +1,6 @@
+requests
+python-dotenv
+anthropic
+gspread
+google-auth
+google-auth-oauthlib

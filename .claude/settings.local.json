@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude /plugin marketplace add https://github.com/apify/agent-skills)",
+      "WebFetch(domain:github.com)"
+    ]
+  }
+}
